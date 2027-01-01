@@ -1,5 +1,5 @@
 import './Banner.css';
-import PackageSale from './sale/PackageSale';
+import PackageSale from './giftCard/giftCard';
 
 /* Year Month Day TIME(T) Hour Minute Seconds*/
 let setStartDate = new Date('2023-05-01T00:00:01');
