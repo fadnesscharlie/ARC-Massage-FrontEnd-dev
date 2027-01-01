@@ -4,37 +4,21 @@ export default function GiftCards(props) {
     <>
       <Alert variant="warning">
         <div className="packageBanner">
-          <Alert.Heading>Give the Perfect Gift!</Alert.Heading>
+          <Alert.Heading>ARC Permanently Closing</Alert.Heading>
 
           <p>
-            Purchase a giftcard as the perfect present to de-stress from the
-            holidays
+            After much reflection, ARC Massage will permanently close its doors at the end of 2026.
+          </p>
+              <p>
+            Over the last few years, Nicolle has been facing health struggles, and after discussing it as a family, we know this is the right decision for her and the road ahead.
+          </p>
+              <p>
+            Thank you for your years of kindness, loyalty, and support—it has truly meant the world to us.
+          </p>
+              <p>
+            Please reach out to Nicolle at nicollecandland.lmt@gmail.com with any questions.
           </p>
 
-          <div className="giftCardButton">
-            <a
-              href="https://squareup.com/gift/ML6ZJCA3WQT2V/order"
-              target="_blank"
-              rel="noreferrer"
-              alt="Buy a giftcard button"
-              className="bookAppLink "
-            >
-              Purchase Now
-            </a>
-          </div>
-
-          <hr />
-          <p>Buy online through Square or contact us using the links below</p>
-
-          <p>
-            Please email{' '}
-            <Alert.Link href="mailto:support@arcmassageandwellness.com?subject=To ARC Massage and Wellness - Gift Cards">
-              support@arcmassageandwellness.com
-            </Alert.Link>{' '}
-            or call{' '}
-            <Alert.Link href="tel:2064753574">(206) 475-3574</Alert.Link> for
-            more information
-          </p>
         </div>
       </Alert>
     </>
