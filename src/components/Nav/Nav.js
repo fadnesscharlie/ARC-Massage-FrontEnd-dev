@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import Intakeq from '../Services/type/Buttons/intakeq/intakeq';
 
 export default function Nav(props) {
   const [open, setOpen] = useState(false);
@@ -40,9 +39,6 @@ export default function Nav(props) {
           </Link>
         </span>
       </ul>
-      <span className="bookNow">
-        <Intakeq />
-      </span>
 
       {/* <div className="hamburger" onClick={toggleMobileMenu}> */}
       <div
@@ -111,12 +107,6 @@ export default function Nav(props) {
             Contact
           </Link>
         </div>
-        <span
-          className="navLinkComponentContainer"
-          onClick={() => setOpen(false)}
-        >
-          <Intakeq className="navLinkComponent" />
-        </span>
       </ul>
     </>
   );
